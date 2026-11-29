@@ -1,0 +1,34 @@
+# Исключения для graphify. Формат как у gitignore.
+# Сборка, медиа и секреты не должны попадать в граф кода.
+
+**/build/
+.gradle/
+.kotlin/
+.cxx/
+captures/
+.idea/
+
+*.apk
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+*.jar
+
+.env
+.env.*
+keystore/
+keystore.properties
+*.jks
+*.keystore
+upload-cloud.properties
+local.properties
+*.pem
+*.key
+
+.specify/
+.cursor/
+specs/
+graphify-out/

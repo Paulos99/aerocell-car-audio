@@ -1,0 +1,6 @@
+# Кэш и маркер с абсолютным путём машины в git не входят.
+cache/
+.graphify_root
+.graphify_analysis.json
+.graphify_partition_cache.json
+manifest.json
